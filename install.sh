@@ -1,7 +1,7 @@
 #!/bin/bash
 #
 # DNSCrypt-Proxy Paranoid Mode Installer
-# https://github.com/D8epDr8am/dnscrypt-paranoid-mode
+# https://github.com/D8epDr8am/dnscrypt-paranoid-mode/blob/Full/install.sh
 #
 
 set -e
